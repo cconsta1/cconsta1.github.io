@@ -55,6 +55,7 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 
 - [SexEst](https://sexest.cyi.ac.cy/): metric skeletal sex estimation with machine learning, published in the *International Journal of Osteoarchaeology* (2022)
 - [AgeEst](https://ageest.hpcf.cyi.ac.cy/): skeletal age-at-death estimation with machine learning, published in *Forensic Science International: Reports* (2023)
+- [Clebsch-Gordan Lab](https://clebsch-gordan-lab.vercel.app/): exact angular-momentum coupling coefficients computed in the browser with BigInt arithmetic, following the method of [Johansson and Forssén](https://arxiv.org/abs/1504.08329), with a calculator, tables and coupling demos, [source on GitHub](https://github.com/cconsta1/clebsch-gordan-lab)
 - [Clowder](https://clowderframework.org/) 3D plugin: web-based 3D model viewing for the NCSA data curation platform
 - [Three.js car demo](https://threejs-car-demo.vercel.app/): a vintage racing car driven with real-time physics in the browser (Three.js, cannon-es), [source on GitHub](https://github.com/cconsta1/threejs_car_demo)
 - [Ocean simulation](https://water-threejs.vercel.app/): a real-time ocean surface with Gerstner waves and GLSL shaders (Three.js), [source on GitHub](https://github.com/cconsta1/water_threejs)
