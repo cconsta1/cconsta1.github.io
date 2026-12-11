@@ -14,8 +14,8 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 
 ### Highlights
 
-- **R squared of 0.98** predicting nuclear potential energy surfaces for nuclei the models had never seen (Université Libre de Bruxelles, 2025)
-- **Around 90 percent accuracy** estimating sex from incomplete archaeological skeletons
+- **Machine learning emulators** of nuclear potential energy surfaces, developed at the Université Libre de Bruxelles
+- **3D previewers for Clowder**, the NCSA data curation platform, built with Three.js and 3DHOP
 - **10 journal articles** in *Physical Review C*, *Journal of Physics G*, *International Journal of Osteoarchaeology*, *Journal of Forensic and Legal Medicine* and more
 - **13 talks in four countries**, including APS meetings, DockerCon and events of NI4OS-Europe, a European Commission Horizon 2020 open science project
 - **Two open-access web apps**, SexEst and AgeEst, with SexEst adopted as a demonstrator service by NI4OS-Europe
@@ -27,7 +27,7 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 - **Independent Researcher**, 2025 to present<br>
   Nuclear structure with covariant density functional theory and machine learning, with Vaia Prassa (University of Thessaly); machine learning for osteoarchaeology and forensic science; first-author papers in 2025 and 2026
 - **Visiting Researcher**, Université Libre de Bruxelles, May to June 2025<br>
-  Built machine learning emulators of nuclear potential energy surfaces from Hartree-Fock-Bogoliubov calculations on the CECI supercomputers in Belgium, reaching an R squared of 0.98 on unseen nuclei
+  Built machine learning emulators of nuclear potential energy surfaces from Hartree-Fock-Bogoliubov calculations on the CECI supercomputers in Belgium
 - **Postdoctoral Research Fellow**, The Cyprus Institute (CaSToRC), Sept to Nov 2024<br>
   Machine learning for prostate cancer: predictive models built from MRI scans on the Cyprus Institute's Cyclone supercomputer
 - **Associate Research Scientist**, The Cyprus Institute (STARC), Jan 2023 to Aug 2024<br>

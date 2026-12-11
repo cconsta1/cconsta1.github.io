@@ -10,7 +10,7 @@ redirect_from:
 
 I'm a theoretical nuclear physicist interested in all things computational and machine learning.
 
-With Vaia Prassa (University of Thessaly), I compute potential energy surfaces for heavy and medium-heavy nuclei using covariant density functional theory, building the data for machine learning in nuclear theory. In 2025, at the Université Libre de Bruxelles, I worked on a similar project: machine learning models that predict potential energy surfaces for heavy, fission-relevant nuclei, reaching an **R squared of 0.98** on nuclei they had never seen.
+I'm currently working with Vaia Prassa (University of Thessaly), computing potential energy surfaces for heavy and medium-heavy nuclei with covariant density functional theory and building the data for machine learning in nuclear theory. It builds on a 2025 project at the Université Libre de Bruxelles, where I developed machine learning models that predict potential energy surfaces for heavy, fission-relevant nuclei.
 
 I also build machine learning for osteoarchaeology and forensic science. Recent work has been published in the *International Journal of Osteoarchaeology* and the *Journal of Forensic and Legal Medicine*, and I built [SexEst](https://sexest.cyi.ac.cy/) and [AgeEst](https://ageest.hpcf.cyi.ac.cy/).
 
