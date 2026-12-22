@@ -8,11 +8,22 @@
   margin-top: 2em;
   padding-left: 1em;
   padding-right: 1em;
-  animation: intro 0.3s both;
-  animation-delay: 0.35s;
 
   @include breakpoint($x-large) {
     max-width: $x-large;
+  }
+}
+
+/* Readable line length for running text, about 75 characters */
+.page__content,
+.archive {
+  p, li {
+    max-width: 34em;
+    text-wrap: pretty;
+  }
+
+  .btn {
+    text-decoration: none;
   }
 }
 

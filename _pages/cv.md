@@ -10,19 +10,19 @@ redirect_from:
 
 [Download full CV (PDF)](/files/Chrysovalantis_Constantinou_CV.pdf){: .btn .btn--info}
 
-Theoretical nuclear physicist working across nuclear structure, machine learning and scientific software, from first-principles physics to deployed web apps, with a parallel practice in generative art
+Theoretical nuclear physicist working on nuclear structure, machine learning and scientific software.
 
-### Highlights
+## Highlights
 
-- **Machine learning emulators** of nuclear potential energy surfaces, developed at the Université Libre de Bruxelles
-- **3D previewers for Clowder**, the NCSA data curation platform, built with Three.js and 3DHOP
-- **10 journal articles** in *Physical Review C*, *Journal of Physics G*, *International Journal of Osteoarchaeology*, *Journal of Forensic and Legal Medicine* and more
-- **13 talks in four countries**, including APS meetings, DockerCon and events of NI4OS-Europe, a European Commission Horizon 2020 open science project
-- **Two open-access web apps**, SexEst and AgeEst, with SexEst adopted as a demonstrator service by NI4OS-Europe
-- **Freelance 3D web development**: interactive Three.js applications built for two companies
-- **Generative art** exhibited at Art Week Volterra 2025, winner of the La Grande Bellezza Award
+- Machine learning emulators of nuclear potential energy surfaces, developed at the Université Libre de Bruxelles
+- 3D previewers for Clowder, the NCSA data curation platform, built with Three.js and 3DHOP
+- 10 journal articles, including papers in *Physical Review C*, *Journal of Physics G*, *International Journal of Osteoarchaeology* and *Journal of Forensic and Legal Medicine*
+- 13 talks in four countries, including APS meetings, DockerCon and events of NI4OS-Europe, a European Commission Horizon 2020 open science project
+- Two open-access web apps, SexEst and AgeEst, with SexEst adopted as a demonstrator service by NI4OS-Europe
+- Freelance work: interactive Three.js applications for two companies
+- Generative art exhibited at Art Week Volterra 2025, winner of the La Grande Bellezza Award
 
-### Experience
+## Experience
 
 - **Independent Researcher**, 2025 to present<br>
   Nuclear structure with covariant density functional theory and machine learning, with Vaia Prassa (University of Thessaly); machine learning for osteoarchaeology and forensic science; first-author papers in 2025 and 2026
@@ -43,7 +43,7 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 - **Graduate Assistant**, University of Notre Dame, Aug 2009 to Sept 2016<br>
   Natural orbitals for no-core configuration interaction calculations with Mark Caprio, using C++ and Python codes run on NERSC supercomputers
 
-### Education
+## Education
 
 - **PhD in Physics**, University of Notre Dame, 2017<br>
   Thesis: [Natural orbitals for the no-core configuration interaction approach](https://arxiv.org/abs/1704.02363)
@@ -51,7 +51,7 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 - **Diploma in Applied Mathematics and Physical Sciences**, National Technical University of Athens, 2009<br>
   State Scholarship Foundation of Greece award for the highest entrance examination score to the School (2003)
 
-### Software and web apps
+## Software and web apps
 
 - [SexEst](https://sexest.cyi.ac.cy/): metric skeletal sex estimation with machine learning, published in the *International Journal of Osteoarchaeology* (2022)
 - [AgeEst](https://ageest.hpcf.cyi.ac.cy/): skeletal age-at-death estimation with machine learning, published in *Forensic Science International: Reports* (2023)
@@ -61,26 +61,26 @@ Theoretical nuclear physicist working across nuclear structure, machine learning
 - [Ocean simulation](https://water-threejs.vercel.app/): a real-time ocean surface with Gerstner waves and GLSL shaders (Three.js), [source on GitHub](https://github.com/cconsta1/water_threejs)
 - More code on [GitHub](https://github.com/cconsta1)
 
-### Skills
+## Skills
 
 - **Languages:** Python, C/C++, JavaScript
 - **Machine learning:** PyTorch, scikit-learn, XGBoost, transfer learning, Vision Transformers
 - **Computing:** HPC (NERSC, CECI, CyI Cyclone), Google Cloud, Docker deployment
 - **Web and graphics:** Streamlit, Dash, Plotly, Three.js, 3DHOP, p5.js
 
-### Teaching and outreach
+## Teaching and outreach
 
 - **Courses taught:** Advanced Electromagnetism, Classical Mechanics, Mathematical Methods for Physicists, Introductory Physics I and II, Review of Fundamental Physics II, Edexcel AS and A Level Physics
 - **Public lecture:** Nuclear physics and the many-body problem, Yale Young Scholars Program, 2017
 - **YouTube:** a physics [channel](https://www.youtube.com/@doctor_no_) in the YouTube Partner Program, covering Edexcel, OxfordAQA, OCR and WJEC physics, plus research-level videos
 - **Peer review:** PLOS ONE and IEEE Journal of Biomedical and Health Informatics
 
-### Art
+## Art
 
 - Exhibited at Art Week Volterra 2025, Italy, and winner of the La Grande Bellezza Award
 - Pieces sold to private collectors; a digital print turned into a t-shirt by the band [The Links](https://www.youtube.com/channel/UC6Di34k3n_YXZ5t2xBAgakQ); animations in a live show by [Sabina Odone](https://www.youtube.com/user/SabinaOdone) in Mexico City (2026)
 
-### Service
+## Service
 
 - Sergeant, Army Corps, Cypriot National Guard, 2001 to 2003
 

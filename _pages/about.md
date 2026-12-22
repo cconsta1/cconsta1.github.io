@@ -8,14 +8,14 @@ redirect_from:
   - /about.html
 ---
 
-I'm a theoretical nuclear physicist interested in all things computational and machine learning.
+I'm a theoretical nuclear physicist. I work on nuclear structure and machine learning, and I write scientific software.
 
-I'm currently working with Vaia Prassa (University of Thessaly), computing potential energy surfaces for heavy and medium-heavy nuclei with covariant density functional theory and building the data for machine learning in nuclear theory. It builds on a 2025 project at the Université Libre de Bruxelles, where I developed machine learning models that predict potential energy surfaces for heavy, fission-relevant nuclei.
+With Vaia Prassa (University of Thessaly), I'm computing potential energy surfaces for heavy and medium-heavy nuclei with covariant density functional theory, as data for machine learning in nuclear theory. This follows a 2025 project at the Université Libre de Bruxelles, where I developed machine learning models that predict potential energy surfaces for heavy, fission-relevant nuclei.
 
-I also build machine learning for osteoarchaeology and forensic science. Recent work has been published in the *International Journal of Osteoarchaeology* and the *Journal of Forensic and Legal Medicine*, and I built [SexEst](https://sexest.cyi.ac.cy/) and [AgeEst](https://ageest.hpcf.cyi.ac.cy/).
+I also apply machine learning to osteoarchaeology and forensic science, most recently in the *International Journal of Osteoarchaeology* and the *Journal of Forensic and Legal Medicine*. Two of the tools are open-access web apps: [SexEst](https://sexest.cyi.ac.cy/) estimates sex from skeletal measurements, and [AgeEst](https://ageest.hpcf.cyi.ac.cy/) estimates age at death.
 
-My generative art has been exhibited at Art Week Volterra, won the La Grande Bellezza Award, sold to private collectors, ended up on a band t-shirt for [The Links](https://www.youtube.com/channel/UC6Di34k3n_YXZ5t2xBAgakQ), and appeared as animations in a live show by [Sabina Odone](https://www.youtube.com/user/SabinaOdone) in Mexico City. I also run a physics [YouTube channel](https://www.youtube.com/@doctor_no_).
+I make generative art too. It was exhibited at Art Week Volterra 2025 and won the La Grande Bellezza Award. One print became a t-shirt for the band [The Links](https://www.youtube.com/channel/UC6Di34k3n_YXZ5t2xBAgakQ), and my animations were part of a live show by [Sabina Odone](https://www.youtube.com/user/SabinaOdone) in Mexico City.
 
-**Have a hard physics problem or data with a real signal? Get in touch.**
+On [YouTube](https://www.youtube.com/@doctor_no_) I teach A-level physics and cover research-level topics.
 
-[Publications](/publications/) · [Talks](/talks/) · [CV](/cv/)
+If you have a physics problem or a dataset you'd like to work on together, [email me](mailto:cconsta1@alumni.nd.edu).
