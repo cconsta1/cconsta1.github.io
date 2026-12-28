@@ -1,0 +1,58 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}">
+
+<head>
+  {% include head.html %}
+</head>
+
+<body>
+  <header class="top">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      {% for link in site.data.navigation.main %}
+      <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+    <button class="theme" type="button" aria-label="Dark theme" aria-pressed="false">
+      <svg class="sun" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <mask id="moon"><rect width="24" height="24" fill="#fff" stroke="none"/><circle class="bite" cx="17" cy="7" r="7.5" fill="#000" stroke="none"/></mask>
+        <circle class="disc" cx="12" cy="12" r="9" fill="currentColor" stroke="none" mask="url(#moon)"/>
+        <path class="rays" d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <aside class="who">
+      <img src="{{ '/images/profile.webp' | relative_url }}" alt="{{ site.author.name }}" width="520" height="528">
+      <p>{{ site.author.bio }}<br>{{ site.author.location }}</p>
+      <ul>
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+        <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
+        <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a></li>
+        <li><a href="https://www.youtube.com/@{{ site.author.youtube }}">YouTube</a></li>
+      </ul>
+    </aside>
+
+    <article>
+      <div class="head">
+        <h1>{{ page.title }}</h1>
+        {% if page.pdf %}
+        <a class="get" href="{{ page.pdf | relative_url }}" download aria-label="Download the full CV as a PDF">
+          <span>PDF</span>
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="arrow" d="M8 2v8.5M4.5 7 8 10.5 11.5 7"/><path d="M3 14h10"/></svg>
+        </a>
+        {% endif %}
+      </div>
+      {{ content }}
+    </article>
+  </main>
+
+  <script type="module" src="{{ '/assets/js/paper.js' | relative_url }}"></script>
+</body>
+
+</html>

@@ -1,15 +1,9 @@
-{% include base_path %}
-
 <meta charset="utf-8">
 
 {% seo %}
 
 {% if page.robots %}
 <meta name="robots" content="{{ page.robots }}">
-{% endif %}
-
-{% if site.atom_feed.hide != true %}
-<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 {% endif %}
 
 <script type="application/ld+json">
@@ -36,16 +30,31 @@
 }
 </script>
 
-<!-- http://t.co/dKP3o1e -->
-<meta name="HandheldFriendly" content="True">
-<meta name="MobileOptimized" content="320">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <script>
-  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  /* Set the theme before first paint, so dark mode does not flash white. Keep the block comment: the page is compressed to one line. */
+  try {
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
+  } catch (e) {}
 </script>
 
-<!-- For all browsers -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
+<link rel="preload" href="{{ '/assets/fonts/oswald-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/paper.css' | relative_url }}">
 
-<meta http-equiv="cleartype" content="on">
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}"/>
+<link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}"/>
+<link rel="icon" type="image/png" href="{{ '/images/favicon-32x32.png' | relative_url }}" sizes="32x32"/>
+<link rel="icon" type="image/png" href="{{ '/images/favicon-192x192.png' | relative_url }}" sizes="192x192"/>
+<link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}"/>
+<link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}"/>
+<meta name="theme-color" content="#ffffff"/>
+
+<!-- MathJax: only loaded on pages that set `mathjax: true` in their front matter -->
+{% if page.mathjax %}
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
+{% endif %}
